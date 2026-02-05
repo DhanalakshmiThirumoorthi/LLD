@@ -1,0 +1,69 @@
+[
+    {
+        "id": 1,
+        "name": "src",
+        "type": "folder",
+        "children": [
+            {
+                "id":2,
+                "name": "Home .js",
+                "type": "file"
+            },
+            {
+                "id":3,
+                "name": "test",
+                "type": "folder",
+                "children": [
+                    {
+                        "id":4,
+                        "name": "test.js",
+                        "type": "file"
+                    },
+                    {
+                        "id":6,
+                        "name": "docs",
+                        "type": "folder",
+                        "children": [
+                            {
+                                "id":7,
+                                "name": "readme.md",
+                                "type": "file"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    { 
+        "id": 8,
+        "name": "public",
+        "type": "folder",
+        "children": [
+            {
+                "id":9,
+                "name": "index.html",
+                "type": "file"
+            }
+        ]
+
+    },
+    {
+        "id": 10,
+        "name": "readme.md",
+        "type": "folder",
+        "children": [
+            {
+                "id":11,
+                "name": "info.txt",
+                "type": "file"
+            }
+        ]  
+
+    },
+    {
+        "id": 5,
+        "name": "package.json",
+        "type": "file"
+    }
+]
